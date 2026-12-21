@@ -22,4 +22,4 @@ PHP · Laravel · Symfony · JavaScript · TypeScript · React · Next.js · Nod
 
 ### Say hi
 
-You can find more on my [portfolio](https://portfolio-website-amber-six.vercel.app), or reach me on [LinkedIn](https://www.linkedin.com/in/mohammed-lamchiyakh-08449821b/).
+You can find more on my [portfolio](https://mohammed--portfolio.vercel.app), or reach me on [LinkedIn](https://www.linkedin.com/in/mohammed-lamchiyakh-08449821b/).
