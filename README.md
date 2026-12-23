@@ -10,11 +10,13 @@ My last role was two years as a full stack developer on a SaaS product, where I 
 
 ### Things I've built
 
+**[Taqrir](https://github.com/NagiAk/Taqrir)**: my biggest personal project, a web app for speech therapists and psychologists in Morocco. It drafts reports with Claude in French, Arabic or Darija, and several people can edit the same report at once.
+
 **[Laravel e-commerce](https://github.com/NagiAk/Laravel-eco-livewire-filament)**: an electronics shop with a Filament admin panel, Stripe checkout and a proper test suite.
 
 **[SAP mini ERP](https://github.com/NagiAk/sap-mini-erp-modernization)**: the same small ERP written twice in ABAP, once old-school and once the modern S/4HANA way, to compare the two.
 
-**[Clinic](https://github.com/NagiAk/Clinic)**: appointment booking for a medical practice, with separate spaces for admins, doctors and patients.
+**[Clinic](https://github.com/NagiAk/Clinic)**: appointment booking for a medical practice. It's a more advanced version of an app I made during my internship at CHU Hassan II, and I built it on my own afterwards.
 
 ### Tools I reach for
 
